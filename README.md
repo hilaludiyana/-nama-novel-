@@ -1,2 +1,0 @@
-# -nama-novel-
-contoh doang
